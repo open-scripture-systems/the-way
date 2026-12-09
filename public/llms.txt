@@ -6,12 +6,12 @@ Season 1, "The Son of Man", has five acts: Galilee, the Mountain, Jerusalem, the
 
 ## Play
 
-- [The Way](https://vadneyk.github.io/the-way/): the game, in the browser
+- [The Way](https://open-scripture-systems.github.io/the-way/): the game, in the browser
 
 ## Source and docs
 
-- [README](https://github.com/VadneyK/the-way#readme): what the game is, its structure, mechanics, inspirations and credits
-- [Source code](https://github.com/VadneyK/the-way): TypeScript and Phaser, MIT license
+- [README](https://github.com/open-scripture-systems/the-way#readme): what the game is, its structure, mechanics, inspirations and credits
+- [Source code](https://github.com/open-scripture-systems/the-way): TypeScript and Phaser, MIT license
 
 ## Optional
 

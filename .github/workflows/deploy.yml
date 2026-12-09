@@ -34,7 +34,7 @@ jobs:
           mkdir -p /tmp/site && cp -r dist /tmp/site/the-way
           python3 -m http.server 8765 -d /tmp/site >/dev/null 2>&1 &
           sleep 1
-          python3 scripts/check_seo.py http://127.0.0.1:8765/the-way/ --site-base http://127.0.0.1:8765/the-way/ --live-base https://vadneyk.github.io/the-way/
+          python3 scripts/check_seo.py http://127.0.0.1:8765/the-way/ --site-base http://127.0.0.1:8765/the-way/ --live-base https://open-scripture-systems.github.io/the-way/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
