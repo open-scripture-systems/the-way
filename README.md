@@ -123,7 +123,3 @@ MIT, free to use, adapt, and share. If you build something with this, we'd love 
 ---
 
 *"Early Christians were called 'followers of The Way' (Acts 9:2). This game is an invitation to walk it."*
-
-## 日本語
-
-聖書にもとづくドット絵の RPG です。弟子たちと歩み、一つ一つの選択が物語を変えます。
