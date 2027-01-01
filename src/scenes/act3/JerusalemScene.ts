@@ -282,11 +282,11 @@ export class JerusalemScene extends Phaser.Scene {
             save = applyEncounterChoice(save, action);
             writeSave(save);
             this.phariseeEncounterDone = true;
-            // Pharisee storms off: dialogue from Peter
+            // Jesus answers the Pharisee
             this.time.delayedCall(400, () => {
               this.dialogue.start({
                 lines: [
-                  { speaker: 'Peter', text: '"If these were silent, the very stones would cry out."' },
+                  { speaker: 'Jesus', text: '"I tell you, if they remain silent, the very stones will cry out."', source: 'Luke 19:40 (BSB)', nameColor: '0xf0c840' },
                 ],
               });
             });
@@ -294,7 +294,7 @@ export class JerusalemScene extends Phaser.Scene {
         }, save);
       } else {
         this.dialogue.start({
-          lines: [{ speaker: 'Pharisee', text: 'Tell your disciples to be quiet!' }],
+          lines: [{ speaker: 'Pharisee', text: '"Teacher, rebuke Your disciples!"', source: 'Luke 19:39 (BSB)' }],
         });
       }
     } else if (npc.npcName === 'Peter') {
@@ -305,7 +305,7 @@ export class JerusalemScene extends Phaser.Scene {
       });
     } else {
       this.dialogue.start({
-        lines: [{ speaker: 'Villager', text: 'Hosanna! Blessed is he who comes in the name of the Lord!' }],
+        lines: [{ speaker: 'Villager', text: '"Hosanna to the Son of David! Blessed is He who comes in the name of the Lord!"', source: 'Matthew 21:9 (BSB)' }],
       });
     }
   }

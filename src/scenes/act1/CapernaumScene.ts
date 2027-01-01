@@ -493,7 +493,7 @@ export class CapernaumScene extends Phaser.Scene {
       onChoice: (action: EncounterAction) => {
         save = applyEncounterChoice(save, action);
 
-        let lines: Array<{speaker: string; text: string}>;
+        let lines: Array<{speaker: string; text: string; source?: string}>;
         switch (action) {
           case 'listen': lines = act1Data.andrew_listen; break;
           case 'serve':  lines = act1Data.andrew_serve;  break;

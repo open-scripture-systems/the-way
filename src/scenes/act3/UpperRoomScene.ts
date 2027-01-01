@@ -197,12 +197,12 @@ export class UpperRoomScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Jesus',
-          text: '"Take, eat; this is my body."',
+          text: '"Take and eat; this is My body."', source: 'Matthew 26:26 (BSB)',
           nameColor: 0xf0c840,
         },
         {
           speaker: 'Jesus',
-          text: '"Drink of it, all of you, for this is my blood of the covenant."',
+          text: '"Drink from it, all of you. This is My blood of the covenant, which is poured out for many for the forgiveness of sins."', source: 'Matthew 26:27-28 (BSB)',
           nameColor: 0xf0c840,
         },
       ],
@@ -239,7 +239,7 @@ export class UpperRoomScene extends Phaser.Scene {
           lines: [
             {
               speaker: 'Jesus',
-              text: '"You do not understand now, but you will understand afterward."',
+              text: '"You do not realize now what I am doing, but later you will understand."', source: 'John 13:7 (BSB)',
               nameColor: 0xf0c840,
             },
           ],
@@ -253,7 +253,7 @@ export class UpperRoomScene extends Phaser.Scene {
           lines: [
             {
               speaker: 'Jesus',
-              text: '"If I do not wash you, you have no share with me."',
+              text: '"Unless I wash you, you have no part with Me."', source: 'John 13:8 (BSB)',
               nameColor: 0xf0c840,
             },
           ],
@@ -264,7 +264,7 @@ export class UpperRoomScene extends Phaser.Scene {
                 lines: [
                   {
                     speaker: 'Jesus',
-                    text: '"You do not understand now, but you will understand afterward."',
+                    text: '"You do not realize now what I am doing, but later you will understand."', source: 'John 13:7 (BSB)',
                     nameColor: 0xf0c840,
                   },
                 ],
@@ -283,7 +283,7 @@ export class UpperRoomScene extends Phaser.Scene {
             lines: [
               {
                 speaker: 'Jesus',
-                text: '"You do not understand now, but you will understand afterward."',
+                text: '"You do not realize now what I am doing, but later you will understand."', source: 'John 13:7 (BSB)',
                 nameColor: 0xf0c840,
               },
             ],
@@ -298,7 +298,7 @@ export class UpperRoomScene extends Phaser.Scene {
           lines: [
             {
               speaker: 'Peter',
-              text: '"Lord, not my feet only but also my hands and my head!"',
+              text: '"Then, Lord, not only my feet, but my hands and my head as well!"', source: 'John 13:9 (BSB)',
             },
           ],
           onComplete: () => this.triggerJudasMoment(),
@@ -313,7 +313,7 @@ export class UpperRoomScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Judas',
-          text: 'Is it I, Lord?',
+          text: '"Surely not I, Rabbi?"', source: 'Matthew 26:25 (BSB)',
         },
       ],
       onComplete: () => {

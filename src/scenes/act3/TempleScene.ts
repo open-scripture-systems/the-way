@@ -190,7 +190,7 @@ export class TempleScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Jesus',
-          text: '"My house shall be called a house of prayer, but you have made it a den of robbers."',
+          text: '"It is written: \'My house will be called a house of prayer.\' But you are making it \'a den of robbers.\'"', source: 'Matthew 21:13 (BSB)',
           nameColor: 0xf0c840,
         },
       ],
@@ -212,8 +212,8 @@ export class TempleScene extends Phaser.Scene {
           this.time.delayedCall(300, () => {
             this.dialogue.start({
               lines: [
-                { speaker: 'Jesus', text: 'She gave everything she had.', nameColor: 0xf0c840 },
-                { speaker: 'Poor Woman', text: '...it is all I have. But it is his.' },
+                { speaker: 'Jesus', text: '"Truly I tell you, this poor widow has put more than all the others into the treasury."', source: 'Mark 12:43 (BSB)', nameColor: 0xf0c840 },
+                { speaker: 'Poor Woman', text: '...it is all I have. But it is his.', source: 'retold from Mark 12:42' },
               ],
               onComplete: () => {
                 save = completeEpisode(save, 'woman_adultery'); // closest available episode key
@@ -328,7 +328,7 @@ export class TempleScene extends Phaser.Scene {
     if (npc.npcName === 'Jesus') {
       this.dialogue.start({
         lines: [
-          { speaker: 'Jesus', text: 'Come to me, all who labor and are heavy laden.', nameColor: 0xf0c840 },
+          { speaker: 'Jesus', text: '"Come to Me, all you who are weary and burdened, and I will give you rest."', source: 'Matthew 11:28 (BSB)', nameColor: 0xf0c840 },
         ],
       });
     } else if (npc.npcName === 'Money Changer') {
@@ -340,7 +340,7 @@ export class TempleScene extends Phaser.Scene {
     } else if (npc.npcName === 'Poor Woman') {
       this.dialogue.start({
         lines: [
-          { speaker: 'Poor Woman', text: "I have only two small coins left. But he gave everything for us, didn't he?" },
+          { speaker: 'Poor Woman', text: 'I have only two small coins left. But everything I have comes from God.', source: 'retold from Mark 12:42' },
         ],
       });
     }

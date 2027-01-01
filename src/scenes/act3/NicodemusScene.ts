@@ -195,29 +195,29 @@ export class NicodemusScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Nicodemus',
-          text: 'Rabbi, we know you are a teacher come from God, for no one can do these signs unless God is with him.',
+          text: '"Rabbi, we know that You are a teacher who has come from God. For no one could perform the signs You are doing if God were not with him."', source: 'John 3:2 (BSB)',
         },
         {
           speaker: 'Jesus',
-          text: '"Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God."',
+          text: '"Truly, truly, I tell you, no one can see the kingdom of God unless he is born again."', source: 'John 3:3 (BSB)',
           nameColor: 0xf0c840,
         },
         {
           speaker: 'Nicodemus',
-          text: 'How can a man be born when he is old? Can he enter a second time into his mother\'s womb?',
+          text: '"How can a man be born when he is old? Can he enter his mother\'s womb a second time to be born?"', source: 'John 3:4 (BSB)',
         },
         {
           speaker: 'Jesus',
-          text: '"The wind blows where it wishes, and you hear its sound, but you do not know where it comes from or where it goes. So it is with everyone who is born of the Spirit."',
+          text: '"The wind blows where it wishes. You hear its sound, but you do not know where it comes from or where it is going. So it is with everyone born of the Spirit."', source: 'John 3:8 (BSB)',
           nameColor: 0xf0c840,
         },
         {
           speaker: 'Nicodemus',
-          text: 'How can these things be?',
+          text: '"How can this be?"', source: 'John 3:9 (BSB)',
         },
         {
           speaker: 'Jesus',
-          text: '"For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life."',
+          text: '"For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life."', source: 'John 3:16 (BSB)',
           nameColor: 0xf0c840,
         },
       ],

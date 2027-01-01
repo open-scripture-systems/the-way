@@ -95,7 +95,7 @@ The most holy moments in the game have **no music**. The game trains you to asso
 - Fonts: Press Start 2P (OFL), Crimson Text (OFL)
 
 ### Scripture
-Verses quoted in the Scroll Rooms are from the [Berean Standard Bible](https://berean.bible) (BSB, public domain). The title screen quotes the [World English Bible](https://worldenglish.bible) (WEB, public domain). `python3 scripts/check_quotations.py` compares each one with the text of its verse; `npm run build` runs it first.
+Verses in the scenes and the Scroll Rooms are from the [Berean Standard Bible](https://berean.bible) (BSB, public domain). In a scene, the line above the words says where they come from: "John 3:3 (BSB)" for the words of the verse, "retold from John 21:17" for words that are not in it. Lines without one are the game's own. The title screen quotes the [World English Bible](https://worldenglish.bible) (WEB, public domain). `python3 scripts/check_quotations.py` compares each one with the text of its verse; `npm run build` runs it first.
 
 ---
 

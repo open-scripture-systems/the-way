@@ -3,6 +3,7 @@ import Phaser from 'phaser';
 export interface DialogueLine {
   speaker: string;
   text: string;
+  source?: string;  // 'John 3:3 (BSB)' for the words of a verse, 'retold from John 21:17' for words that are not
   portrait?: string;
   nameColor?: number | string;  // accepts "0xc9a84c" strings from JSON or raw numbers
 }
@@ -24,6 +25,7 @@ export class DialogueSystem {
   private scene: Phaser.Scene;
   private box!: Phaser.GameObjects.Graphics;
   private nameText!: Phaser.GameObjects.Text;
+  private sourceText!: Phaser.GameObjects.Text;
   private bodyText!: Phaser.GameObjects.Text;
   private continueArrow!: Phaser.GameObjects.Text;
 
@@ -50,6 +52,14 @@ export class DialogueSystem {
       color: '#f5deb3',
       resolution: 3,
     }).setDepth(101).setScrollFactor(0);
+
+    // Where the words come from, at the right end of the line with the speaker's name
+    this.sourceText = this.scene.add.text(BOX_X + BOX_W - PAD, BOX_Y + PAD - 1, '', {
+      fontFamily: 'Georgia, "Times New Roman", serif',
+      fontSize: '8px',
+      color: '#c8b48c',
+      resolution: 3,
+    }).setOrigin(1, 0).setDepth(101).setScrollFactor(0);
 
     this.bodyText = this.scene.add.text(BOX_X + PAD, BOX_Y + PAD + 14, '', {
       fontFamily: 'Georgia, "Times New Roman", serif',
@@ -85,6 +95,7 @@ export class DialogueSystem {
   private setVisible(v: boolean) {
     this.box.setVisible(v);
     this.nameText.setVisible(v);
+    this.sourceText.setVisible(v);
     this.bodyText.setVisible(v);
     if (!v) this.continueArrow.setVisible(false);
   }
@@ -105,6 +116,7 @@ export class DialogueSystem {
     if (this.currentLine >= this.lines.length) { this.finish(); return; }
     const line = this.lines[this.currentLine];
     this.nameText.setText(line.speaker.toUpperCase());
+    this.sourceText.setText(line.source ?? '');
     const nc = typeof line.nameColor === 'string' ? parseInt(line.nameColor, 16) : line.nameColor;
     this.nameText.setColor(
       nc ? Phaser.Display.Color.IntegerToColor(nc).rgba : '#f5deb3',

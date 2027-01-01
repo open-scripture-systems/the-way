@@ -203,10 +203,10 @@ export class EmmausScene extends Phaser.Scene {
       .setVisible(false);
   }
 
-  private showScriptureCard(text: string) {
+  private showScriptureCard(text: string, source?: string) {
     if (this.scriptureCardVisible) return;
     this.scriptureCardVisible = true;
-    this.scriptureCard.setText(text).setVisible(true);
+    this.scriptureCard.setText(source ? `${text}\n${source}` : text).setVisible(true);
     this.tweens.add({
       targets: this.scriptureCard,
       alpha: 1,
@@ -286,7 +286,7 @@ export class EmmausScene extends Phaser.Scene {
     // Bread blessing dialogue
     this.dialogue.start({
       lines: [
-        { speaker: 'Stranger', text: 'He took the bread and gave thanks...' },
+        { speaker: 'Narrator', text: 'He took bread, spoke a blessing and broke it, and gave it to them.', source: 'Luke 24:30 (BSB)' },
       ],
       onComplete: () => {
         this.cameras.main.flash(600, 255, 255, 240, true);
@@ -311,11 +311,11 @@ export class EmmausScene extends Phaser.Scene {
               lines: [
                 {
                   speaker: 'Cleopas',
-                  text: '"Were not our hearts burning within us while he talked with us on the road?"',
+                  text: '"Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?"', source: 'Luke 24:32 (BSB)',
                 },
                 {
-                  speaker: 'Disciple',
-                  text: '"He explained the Scriptures to us, and we knew him in the breaking of the bread."',
+                  speaker: 'Narrator',
+                  text: 'Then the two told what had happened on the road, and how they had recognized Jesus in the breaking of the bread.', source: 'Luke 24:35 (BSB)',
                 },
               ],
               onComplete: () => {
@@ -370,11 +370,11 @@ export class EmmausScene extends Phaser.Scene {
     // Scripture milestone cards
     if (!this.milestone200 && px > 200) {
       this.milestone200 = true;
-      this.showScriptureCard('He began with Moses and all the Prophets...');
+      this.showScriptureCard('And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself.', 'Luke 24:27 (BSB)');
     }
     if (!this.milestone400 && px > 400) {
       this.milestone400 = true;
-      this.showScriptureCard('"The Messiah had to suffer these things and enter his glory."');
+      this.showScriptureCard('"Was it not necessary for the Christ to suffer these things and then to enter His glory?"', 'Luke 24:26 (BSB)');
     }
     if (!this.milestone600 && px > 600) {
       this.milestone600 = true;
@@ -384,7 +384,7 @@ export class EmmausScene extends Phaser.Scene {
     }
     if (!this.milestone800 && px > 800) {
       this.milestone800 = true;
-      this.showScriptureCard('"Were not our hearts burning within us while he talked with us on the road?"');
+      this.showScriptureCard('"Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?"', 'Luke 24:32 (BSB)');
     }
 
     // Arrival at Emmaus: inn appears ahead

@@ -366,13 +366,13 @@ export class CanaScene extends Phaser.Scene {
       if (this.miracleTriggered) {
         this.dialogue.start({
           lines: [
-            { speaker: 'Jesus', text: 'The hour is coming when you will know the Father more fully.', nameColor: '0xfff4cc' },
+            { speaker: 'Narrator', text: 'Jesus performed this, the first of His signs, at Cana in Galilee. He thus revealed His glory, and His disciples believed in Him.', source: 'John 2:11 (BSB)' },
           ],
         });
       } else {
         this.dialogue.start({
           lines: [
-            { speaker: 'Jesus', text: 'My hour has not yet come.', nameColor: '0xfff4cc' },
+            { speaker: 'Jesus', text: '"My hour has not yet come."', source: 'John 2:4 (BSB)', nameColor: '0xfff4cc' },
           ],
         });
       }
@@ -391,18 +391,18 @@ export class CanaScene extends Phaser.Scene {
     if (this.maryEncounterDone) {
       this.dialogue.start({
         lines: [
-          { speaker: 'Mary', text: 'Whatever he tells you, do it.', nameColor: '0xa07060' },
+          { speaker: 'Mary', text: '"Do whatever He tells you."', source: 'John 2:5 (BSB)', nameColor: '0xa07060' },
         ],
       });
       return;
     }
 
     // Determine intro lines: act1Data may not have water_to_wine_intro yet
-    type DialogueLine = { speaker: string; text: string; nameColor?: string };
+    type DialogueLine = { speaker: string; text: string; source?: string; nameColor?: string };
     const act1Any = act1Data as unknown as Record<string, DialogueLine[]>;
     const introLines: DialogueLine[] = act1Any.water_to_wine_intro
       ? act1Any.water_to_wine_intro
-      : [{ speaker: 'Mary', text: 'They have no wine.', nameColor: '0xa07060' }];
+      : [{ speaker: 'Mary', text: '"They have no more wine."', source: 'John 2:3 (BSB)', nameColor: '0xa07060' }];
 
     this.dialogue.start({
       lines: introLines,
@@ -430,14 +430,14 @@ export class CanaScene extends Phaser.Scene {
       case 'serve':
         this.dialogue.start({
           lines: [
-            { speaker: 'Jesus', text: 'Fill the jars with water.', nameColor: '0xfff4cc' },
+            { speaker: 'Jesus', text: '"Fill the jars with water."', source: 'John 2:7 (BSB)', nameColor: '0xfff4cc' },
           ],
           onComplete: () => {
             this.animateJarsToWine();
             this.time.delayedCall(800, () => {
               this.dialogue.start({
                 lines: [
-                  { speaker: 'Jesus', text: 'Draw some out now and take it to the master of the feast.', nameColor: '0xfff4cc' },
+                  { speaker: 'Jesus', text: '"Now draw some out, and take it to the master of the banquet."', source: 'John 2:8 (BSB)', nameColor: '0xfff4cc' },
                 ],
                 onComplete: () => this.performMiracle(save),
               });
@@ -449,7 +449,7 @@ export class CanaScene extends Phaser.Scene {
       case 'listen':
         this.dialogue.start({
           lines: [
-            { speaker: 'Jesus', text: 'My hour has not yet come.', nameColor: '0xfff4cc' },
+            { speaker: 'Jesus', text: '"My hour has not yet come."', source: 'John 2:4 (BSB)', nameColor: '0xfff4cc' },
           ],
           onComplete: () => {
             this.animateJarsToWine();
@@ -467,7 +467,7 @@ export class CanaScene extends Phaser.Scene {
       default:
         this.dialogue.start({
           lines: [
-            { speaker: 'Mary', text: 'Whatever he tells you, do it.', nameColor: '0xa07060' },
+            { speaker: 'Mary', text: '"Do whatever He tells you."', source: 'John 2:5 (BSB)', nameColor: '0xa07060' },
           ],
           onComplete: () => {
             this.animateJarsToWine();

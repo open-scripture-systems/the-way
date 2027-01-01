@@ -233,11 +233,11 @@ export class RestorationScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Jesus',
-          text: '"Simon, son of John, do you love me more than these?"',
+          text: '"Simon son of John, do you love Me more than these?"', source: 'John 21:15 (BSB)',
           nameColor: '0xf0c840',
         },
-        { speaker: 'Peter', text: '"Yes, Lord; you know that I love you."' },
-        { speaker: 'Jesus', text: '"Feed my lambs."', nameColor: '0xf0c840' },
+        { speaker: 'Peter', text: '"Yes, Lord, You know I love You."', source: 'John 21:15 (BSB)' },
+        { speaker: 'Jesus', text: '"Feed My lambs."', source: 'John 21:15 (BSB)', nameColor: '0xf0c840' },
       ],
       onComplete: () => {
         this.time.delayedCall(1000, () => this.startRound2());
@@ -251,11 +251,11 @@ export class RestorationScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Jesus',
-          text: '"Simon, son of John, do you love me?"',
+          text: '"Simon son of John, do you love Me?"', source: 'John 21:16 (BSB)',
           nameColor: '0xf0c840',
         },
-        { speaker: 'Peter', text: '"Yes, Lord; you know that I love you."' },
-        { speaker: 'Jesus', text: '"Tend my sheep."', nameColor: '0xf0c840' },
+        { speaker: 'Peter', text: '"Yes, Lord, You know I love You."', source: 'John 21:16 (BSB)' },
+        { speaker: 'Jesus', text: '"Shepherd My sheep."', source: 'John 21:16 (BSB)', nameColor: '0xf0c840' },
       ],
       onComplete: () => {
         this.time.delayedCall(1000, () => this.startRound3());
@@ -270,7 +270,7 @@ export class RestorationScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Jesus',
-          text: '"Simon, son of John, do you love me?"',
+          text: '"Simon son of John, do you love Me?"', source: 'John 21:17 (BSB)',
           nameColor: '0xf0c840',
         },
       ],
@@ -296,6 +296,7 @@ export class RestorationScene extends Phaser.Scene {
         {
           speaker: 'Jesus',
           text: `"${playerName}, do you love me?"`,
+          source: 'retold from John 21:17',
           nameColor: '0xf0c840',
         },
       ],
@@ -332,10 +333,10 @@ export class RestorationScene extends Phaser.Scene {
   private startGreatCommission() {
     this.dialogue.start({
       lines: [
-        { speaker: 'Jesus', text: '"Feed my sheep."', nameColor: '0xf0c840' },
+        { speaker: 'Jesus', text: '"Feed My sheep."', source: 'John 21:17 (BSB)', nameColor: '0xf0c840' },
         {
           speaker: 'Jesus',
-          text: '"Go therefore and make disciples of all nations... And behold, I am with you always, to the end of the age."',
+          text: '"Therefore go and make disciples of all nations... And surely I am with you always, even to the end of the age."', source: 'Matthew 28:19-20 (BSB)',
           nameColor: '0xf0c840',
         },
       ],
