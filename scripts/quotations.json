@@ -1,0 +1,46 @@
+{
+  "about": "Used by scripts/check_quotations.py. BSB: Berean Standard Bible, public domain, https://berean.bible. WEB: World English Bible, public domain, https://worldenglish.bible.",
+  "verses": {
+    "BSB": {
+      "Isaiah 55:1": "“Come, all you who are thirsty, come to the waters; and you without money, come, buy, and eat! Come, buy wine and milk without money and without cost!",
+      "Isaiah 55:2": "Why spend money on that which is not bread, and your labor on that which does not satisfy? Listen carefully to Me, and eat what is good, and your soul will delight in the richest of foods.",
+      "Isaiah 55:3": "Incline your ear and come to Me; listen, so that your soul may live. I will make with you an everlasting covenant—My loving devotion promised to David.",
+      "Ezekiel 36:26": "I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh.",
+      "Jeremiah 16:16": "But for now I will send for many fishermen, declares the LORD, and they will catch them. After that I will send for many hunters, and they will hunt them down on every mountain and hill, even from the clefts of the rocks.",
+      "Ezekiel 36:27": "And I will put My Spirit within you and cause you to walk in My statutes and to carefully observe My ordinances.",
+      "John 3:10": "“You are Israel’s teacher,” said Jesus, “and you do not understand these things?",
+      "John 3:14": "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up,",
+      "Isaiah 25:6": "On this mountain the LORD of Hosts will prepare a banquet for all the peoples, a feast of aged wine, of choice meat, of finely aged wine.",
+      "Revelation 22:17": "The Spirit and the bride say, “Come!” Let the one who hears say, “Come!” And let the one who is thirsty come, and the one who desires the water of life drink freely.",
+      "John 4:14": "But whoever drinks the water I give him will never thirst. Indeed, the water I give him will become in him a fount of water springing up to eternal life.”",
+      "John 1:39": "“Come and see,” He replied. So they went and saw where He was staying, and spent that day with Him. It was about the tenth hour.",
+      "Genesis 3:9": "But the LORD God called out to the man, “Where are you?”",
+      "Genesis 1:3": "And God said, “Let there be light,” and there was light.",
+      "John 1:1": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "John 14:6": "Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me."
+    },
+    "WEB": {
+      "John 14:6": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me."
+    }
+  },
+  "quoted": [
+    {"version": "BSB", "verses": ["Isaiah 55:1", "Isaiah 55:2", "Isaiah 55:3"], "words": "Come, all you who are thirsty, come to the waters... Incline your ear and come to Me; listen, so that your soul may live."},
+    {"version": "BSB", "verses": ["Ezekiel 36:26"], "words": "I will give you a new heart and put a new spirit within you."},
+    {"version": "BSB", "verses": ["Jeremiah 16:16"], "words": "I will send for many fishermen... and they will catch them."},
+    {"version": "BSB", "verses": ["Ezekiel 36:26", "Ezekiel 36:27"], "words": "I will give you a new heart and put a new spirit within you... I will put My Spirit within you."},
+    {"version": "BSB", "verses": ["John 3:10"], "words": "You are Israel's teacher... and you do not understand these things?"},
+    {"version": "BSB", "verses": ["John 3:14"], "words": "Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up."},
+    {"version": "BSB", "verses": ["Isaiah 25:6"], "words": "a banquet for all the peoples, a feast of aged wine."},
+    {"version": "BSB", "verses": ["Isaiah 55:1"], "words": "Come, all you who are thirsty"},
+    {"version": "BSB", "verses": ["Revelation 22:17"], "words": "let the one who is thirsty come, and the one who desires the water of life drink freely."},
+    {"version": "BSB", "verses": ["John 4:14"], "words": "a fount of water springing up to eternal life,"},
+    {"version": "BSB", "verses": ["John 1:39"], "words": "Come and see,", "cited": false},
+    {"version": "BSB", "verses": ["Genesis 3:9"], "words": "Where are you?", "cited": false},
+    {"version": "BSB", "verses": ["Revelation 22:17"], "words": "Come!", "cited": false},
+    {"version": "BSB", "verses": ["Genesis 1:3"], "words": "Let there be light,", "cited": false},
+    {"version": "BSB", "verses": ["John 1:1"], "words": "In the beginning was the Word.", "cited": false},
+    {"version": "WEB", "verses": ["John 14:6"], "words": "I am the way, the truth, and the life.", "on": "title screen", "cite": "John 14:6 (WEB)"},
+    {"version": "BSB", "verses": ["John 14:6"], "words": "I am the way and the truth and the life.", "on": "README", "cite": "(John 14:6, Berean Standard Bible)"}
+  ],
+  "other": ["come", "again", "from above", "from above.", "look and live", "follow", "Rabbi Shammai says... Rabbi Hillel says...", "I say to you", "it is written", "living water"]
+}
