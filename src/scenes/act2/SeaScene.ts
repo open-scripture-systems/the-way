@@ -286,8 +286,8 @@ export class SeaScene extends Phaser.Scene {
     this.player.frozen = true;
     this.dialogue.start({
       lines: [
-        { speaker: 'Boy', text: "Here, five loaves and two fish. It's all I have." },
-        { speaker: 'Jesus', text: '"Bring them here to me."', nameColor: '0xf0c840' },
+        { speaker: 'Boy', text: "Here, five loaves and two fish. It's all I have.", source: 'retold from John 6:9' },
+        { speaker: 'Jesus', text: '"Bring them here to Me."', source: 'Matthew 14:18 (BSB)', nameColor: '0xf0c840' },
       ],
       onComplete: () => {
         holyFlash(this);
@@ -337,7 +337,7 @@ export class SeaScene extends Phaser.Scene {
         lines: [
           {
             speaker: 'Jesus',
-            text: '"Gather up the fragments left over, that nothing may be lost."',
+            text: '"Gather the pieces that are left over, so that nothing will be wasted."', source: 'John 6:12 (BSB)',
             nameColor: '0xf0c840',
           },
         ],
@@ -376,9 +376,9 @@ export class SeaScene extends Phaser.Scene {
         lines: [
           {
             speaker: 'Peter',
-            text: 'Lord, if it is you, command me to come to you on the water.',
+            text: '"Lord, if it is You, command me to come to You on the water."', source: 'Matthew 14:28 (BSB)',
           },
-          { speaker: 'Jesus', text: '"Come."', nameColor: '0xf0c840' },
+          { speaker: 'Jesus', text: '"Come."', source: 'Matthew 14:29 (BSB)', nameColor: '0xf0c840' },
         ],
         onComplete: () => this.beginWalkOnWater(),
       });
@@ -438,10 +438,10 @@ export class SeaScene extends Phaser.Scene {
     this.time.delayedCall(400, () => {
       this.dialogue.start({
         lines: [
-          { speaker: 'Peter', text: 'Lord, save me!' },
+          { speaker: 'Peter', text: '"Lord, save me!"', source: 'Matthew 14:30 (BSB)' },
           {
             speaker: 'Jesus',
-            text: '"O you of little faith, why did you doubt?"',
+            text: '"You of little faith, why did you doubt?"', source: 'Matthew 14:31 (BSB)',
             nameColor: '0xf0c840',
           },
         ],
@@ -478,7 +478,7 @@ export class SeaScene extends Phaser.Scene {
     this.time.delayedCall(500, () => {
       this.dialogue.start({
         lines: [
-          { speaker: 'Disciple', text: 'Truly, you are the Son of God.' },
+          { speaker: 'Disciple', text: '"Truly You are the Son of God!"', source: 'Matthew 14:33 (BSB)' },
         ],
         onComplete: () => {
           this.player.frozen = false;
@@ -648,7 +648,7 @@ export class SeaScene extends Phaser.Scene {
         lines: [
           {
             speaker: 'Jesus',
-            text: '"I am the bread of life; whoever comes to me shall not hunger, and whoever believes in me shall never thirst."',
+            text: '"I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst."', source: 'John 6:35 (BSB)',
             nameColor: '0xf0c840',
           },
         ],

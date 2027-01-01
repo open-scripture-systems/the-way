@@ -85,7 +85,7 @@ export class TombScene extends Phaser.Scene {
             lines: [
               {
                 speaker: 'Mary',
-                text: 'They have taken the Lord out of the tomb, and I do not know where they have laid him.',
+                text: '"They have taken my Lord away, and I do not know where they have put Him."', source: 'John 20:13 (BSB)',
               },
             ],
           });
@@ -246,7 +246,7 @@ export class TombScene extends Phaser.Scene {
           { speaker: 'Mary', text: '...It is empty.' },
           {
             speaker: 'Angel',
-            text: '"Why do you seek the living among the dead? He is not here, he is risen."',
+            text: '"Why do you look for the living among the dead? He is not here; He has risen!"', source: 'Luke 24:5-6 (BSB)',
             nameColor: '0xffffff',
           },
         ],
@@ -267,14 +267,14 @@ export class TombScene extends Phaser.Scene {
     this.time.delayedCall(600, () => {
       this.dialogue.start({
         lines: [
-          { speaker: 'Stranger', text: '"Woman, why are you weeping? Whom are you seeking?"' },
+          { speaker: 'Stranger', text: '"Woman, why are you weeping? Whom are you seeking?"', source: 'John 20:15 (BSB)' },
           {
             speaker: 'Mary',
-            text: '"Sir, if you have carried him away, tell me where you have laid him."',
+            text: '"Sir, if you have carried Him off, tell me where you have put Him, and I will get Him."', source: 'John 20:15 (BSB)',
           },
           {
             speaker: 'Jesus',
-            text: '"Mary."',
+            text: '"Mary."', source: 'John 20:16 (BSB)',
             nameColor: '0xf0c840',
           },
         ],
@@ -302,10 +302,10 @@ export class TombScene extends Phaser.Scene {
       this.time.delayedCall(600, () => {
         this.dialogue.start({
           lines: [
-            { speaker: 'Mary', text: '"Rabboni!"' },
+            { speaker: 'Mary', text: '"Rabboni!"', source: 'John 20:16 (BSB)' },
             {
               speaker: 'Jesus',
-              text: '"Do not cling to me... but go to my brothers."',
+              text: '"Do not cling to Me, for I have not yet ascended to the Father. But go and tell My brothers, \'I am ascending to My Father and your Father, to My God and your God.\'"', source: 'John 20:17 (BSB)',
               nameColor: '0xf0c840',
             },
           ],

@@ -107,7 +107,7 @@ export class GethsemaneScene extends Phaser.Scene {
           lines: [
             {
               speaker: 'Jesus',
-              text: '"My soul is very sorrowful, even to death. Remain here and watch with me."',
+              text: '"My soul is consumed with sorrow to the point of death. Stay here and keep watch with Me."', source: 'Matthew 26:38 (BSB)',
               nameColor: '0xf0c840',
             },
           ],
@@ -304,7 +304,7 @@ export class GethsemaneScene extends Phaser.Scene {
           this.time.delayedCall(400, () => {
             this.dialogue.start({
               lines: [
-                { speaker: 'Peter', text: 'Lord... I will not deny you.' },
+                { speaker: 'Peter', text: '"Even if I have to die with You, I will never deny You."', source: 'Matthew 26:35 (BSB)' },
               ],
             });
           });
@@ -324,14 +324,14 @@ export class GethsemaneScene extends Phaser.Scene {
                 lines: [
                   {
                     speaker: 'Jesus',
-                    text: '"Could you not watch with me one hour?"',
+                    text: '"Were you not able to keep watch with Me for one hour?"', source: 'Matthew 26:40 (BSB)',
                     nameColor: '0xf0c840',
                   },
                 ],
               });
             });
           } else {
-            // Third doze: "The hour has come"
+            // Third doze: "the hour is near"
             this.dozeSequenceDone = true;
             this.player.frozen = true;
             this.time.delayedCall(400, () => {
@@ -339,7 +339,7 @@ export class GethsemaneScene extends Phaser.Scene {
                 lines: [
                   {
                     speaker: 'Jesus',
-                    text: '"The hour has come. See, my betrayer is at hand."',
+                    text: '"Look, the hour is near... See, My betrayer is approaching!"', source: 'Matthew 26:45-46 (BSB)',
                     nameColor: '0xf0c840',
                   },
                 ],
@@ -417,7 +417,7 @@ export class GethsemaneScene extends Phaser.Scene {
         // Judas speaks
         this.dialogue.start({
           lines: [
-            { speaker: 'Judas', text: 'Rabbi!' },
+            { speaker: 'Judas', text: '"Greetings, Rabbi!"', source: 'Matthew 26:49 (BSB)' },
           ],
           onComplete: () => {
             // Judas kisses Jesus: red flash
@@ -427,7 +427,7 @@ export class GethsemaneScene extends Phaser.Scene {
                 lines: [
                   {
                     speaker: 'Jesus',
-                    text: '"Friend, do what you came to do."',
+                    text: '"Friend, do what you came for."', source: 'Matthew 26:50 (BSB)',
                     nameColor: '0xf0c840',
                   },
                 ],
@@ -476,7 +476,7 @@ export class GethsemaneScene extends Phaser.Scene {
         lines: [
           {
             speaker: 'Jesus',
-            text: '"My soul is very sorrowful, even to death. Remain here and watch with me."',
+            text: '"My soul is consumed with sorrow to the point of death. Stay here and keep watch with Me."', source: 'Matthew 26:38 (BSB)',
             nameColor: '0xf0c840',
           },
         ],
@@ -484,8 +484,8 @@ export class GethsemaneScene extends Phaser.Scene {
     } else if (npc.npcName === 'Peter') {
       this.dialogue.start({
         lines: [
-          { speaker: 'Peter', text: 'I will never leave you. Whatever happens.' },
-          { speaker: 'Peter', text: 'Even if I must die with you.' },
+          { speaker: 'Peter', text: 'I will never leave you. Whatever happens.', source: 'retold from Matthew 26:33' },
+          { speaker: 'Peter', text: '"Even if I have to die with You, I will never deny You."', source: 'Matthew 26:35 (BSB)' },
         ],
       });
     } else if (npc.npcName === 'Andrew') {

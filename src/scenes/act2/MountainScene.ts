@@ -360,7 +360,7 @@ export class MountainScene extends Phaser.Scene {
     if (this.jesusSpoke) {
       this.dialogue.start({
         lines: [
-          { speaker: 'Jesus', text: 'Go. Meet those on this hillside who live these words.', nameColor: '0xf0c840' },
+          { speaker: 'Narrator', text: 'Meet those on this hillside who live these words.' },
         ],
       });
       return;
@@ -368,10 +368,10 @@ export class MountainScene extends Phaser.Scene {
     this.jesusSpoke = true;
     this.dialogue.start({
       lines: [
-        { speaker: 'Jesus', text: '"Blessed are the poor in spirit, for theirs is the kingdom of heaven."', nameColor: '0xf0c840' },
-        { speaker: 'Jesus', text: '"Blessed are those who mourn, for they shall be comforted."', nameColor: '0xf0c840' },
-        { speaker: 'Jesus', text: '"Blessed are the meek, for they shall inherit the earth."', nameColor: '0xf0c840' },
-        { speaker: 'Jesus', text: 'Go. Meet those on this hillside who live these words.', nameColor: '0xf0c840' },
+        { speaker: 'Jesus', text: '"Blessed are the poor in spirit, for theirs is the kingdom of heaven."', source: 'Matthew 5:3 (BSB)', nameColor: '0xf0c840' },
+        { speaker: 'Jesus', text: '"Blessed are those who mourn, for they will be comforted."', source: 'Matthew 5:4 (BSB)', nameColor: '0xf0c840' },
+        { speaker: 'Jesus', text: '"Blessed are the meek, for they will inherit the earth."', source: 'Matthew 5:5 (BSB)', nameColor: '0xf0c840' },
+        { speaker: 'Narrator', text: 'Meet those on this hillside who live these words.' },
       ],
     });
   }
@@ -391,7 +391,7 @@ export class MountainScene extends Phaser.Scene {
       situation: 'A beggar sits alone at the edge of the crowd. His robe is torn.',
       onChoice: (action: EncounterAction) => {
         applyEncounterChoice(save, action);
-        let lines: Array<{ speaker: string; text: string }>;
+        let lines: Array<{ speaker: string; text: string; source?: string }>;
         switch (action) {
           case 'listen':
             lines = [{ speaker: 'Beggar', text: 'I have nothing. But somehow... I feel like I belong here.' }];
@@ -431,12 +431,12 @@ export class MountainScene extends Phaser.Scene {
       situation: 'An old woman weeps quietly, holding a small clay lamp.',
       onChoice: (action: EncounterAction) => {
         applyEncounterChoice(save, action);
-        let lines: Array<{ speaker: string; text: string }>;
+        let lines: Array<{ speaker: string; text: string; source?: string }>;
         switch (action) {
           case 'listen':
             lines = [
               { speaker: 'Widow', text: 'My husband died last spring.' },
-              { speaker: 'Widow', text: 'I came because I heard this teacher says the mourners will be comforted.' },
+              { speaker: 'Widow', text: 'I came because I heard this teacher says the mourners will be comforted.', source: 'retold from Matthew 5:4' },
             ];
             break;
           case 'pray':
@@ -478,7 +478,7 @@ export class MountainScene extends Phaser.Scene {
       situation: 'A small child is being pushed aside by adults trying to get closer.',
       onChoice: (action: EncounterAction) => {
         applyEncounterChoice(save, action);
-        let lines: Array<{ speaker: string; text: string }>;
+        let lines: Array<{ speaker: string; text: string; source?: string }>;
         switch (action) {
           case 'serve':
             lines = [
@@ -519,7 +519,7 @@ export class MountainScene extends Phaser.Scene {
       situation: 'A young scribe writes furiously, trying to capture every word.',
       onChoice: (action: EncounterAction) => {
         applyEncounterChoice(save, action);
-        let lines: Array<{ speaker: string; text: string }>;
+        let lines: Array<{ speaker: string; text: string; source?: string }>;
         switch (action) {
           case 'listen':
             lines = [
@@ -530,7 +530,7 @@ export class MountainScene extends Phaser.Scene {
           case 'serve':
             lines = [
               { speaker: 'You',   text: '(You hold the inkpot steady for him as he writes.)' },
-              { speaker: 'Scribe', text: 'Blessed are those who hunger and thirst for righteousness... yes, that is exactly it.' },
+              { speaker: 'Scribe', text: 'Blessed are those who hunger and thirst for righteousness... yes, that is exactly it.', source: 'retold from Matthew 5:6' },
             ];
             break;
           case 'pray':
@@ -562,7 +562,7 @@ export class MountainScene extends Phaser.Scene {
       situation: 'A merchant is arguing with a debtor. The amount is small.',
       onChoice: (action: EncounterAction) => {
         applyEncounterChoice(save, action);
-        let lines: Array<{ speaker: string; text: string }>;
+        let lines: Array<{ speaker: string; text: string; source?: string }>;
         switch (action) {
           case 'serve':
             lines = [
@@ -574,7 +574,7 @@ export class MountainScene extends Phaser.Scene {
           case 'listen':
             lines = [
               { speaker: 'Merchant', text: "He owes me three denarii. Three! But listening to this teacher..." },
-              { speaker: 'Merchant', text: 'Blessed are the merciful. Maybe I can afford to be merciful today.' },
+              { speaker: 'Merchant', text: 'Blessed are the merciful. Maybe I can afford to be merciful today.', source: 'retold from Matthew 5:7' },
             ];
             break;
           case 'pray':
@@ -609,7 +609,7 @@ export class MountainScene extends Phaser.Scene {
       situation: 'A shepherd stands apart, watching his sheep on the lower slope.',
       onChoice: (action: EncounterAction) => {
         applyEncounterChoice(save, action);
-        let lines: Array<{ speaker: string; text: string }>;
+        let lines: Array<{ speaker: string; text: string; source?: string }>;
         switch (action) {
           case 'listen':
             lines = [
@@ -620,7 +620,7 @@ export class MountainScene extends Phaser.Scene {
           case 'serve':
             lines = [
               { speaker: 'You',      text: '(You stand beside him and watch the flock together.)' },
-              { speaker: 'Shepherd', text: 'Blessed are the pure in heart, for they shall see God. I wonder... is that me?' },
+              { speaker: 'Shepherd', text: 'Blessed are the pure in heart, for they will see God. I wonder... is that me?', source: 'retold from Matthew 5:8' },
             ];
             break;
           case 'pray':
@@ -655,7 +655,7 @@ export class MountainScene extends Phaser.Scene {
       situation: 'Two men at the edge of the crowd are on the verge of a fight, voices raised, fists clenched.',
       onChoice: (action: EncounterAction) => {
         applyEncounterChoice(save, action);
-        let lines: Array<{ speaker: string; text: string }>;
+        let lines: Array<{ speaker: string; text: string; source?: string }>;
         switch (action) {
           case 'serve':
             lines = [
@@ -708,13 +708,13 @@ export class MountainScene extends Phaser.Scene {
       situation: 'A man with bruises on his face stands quietly at the edge, beaten yesterday for following Jesus.',
       onChoice: (action: EncounterAction) => {
         applyEncounterChoice(save, action);
-        let lines: Array<{ speaker: string; text: string }>;
+        let lines: Array<{ speaker: string; text: string; source?: string }>;
         switch (action) {
           case 'pray':
             lines = [
               { speaker: 'You',     text: '(You lay a hand on his shoulder and pray for him.)' },
               { speaker: 'Follower', text: 'Thank you. I needed someone to see.' },
-              { speaker: 'Follower', text: '...Blessed are those who are persecuted for righteousness. He said that too.' },
+              { speaker: 'Follower', text: '...Blessed are those who are persecuted because of righteousness. He said that too.', source: 'retold from Matthew 5:10' },
             ];
             break;
           case 'listen':
@@ -749,7 +749,7 @@ export class MountainScene extends Phaser.Scene {
     const lines = [
       [{ speaker: 'Listener', text: 'Shhh... I am trying to hear every word.' }],
       [{ speaker: 'Listener', text: 'Have you ever heard anyone speak like this?' }],
-      [{ speaker: 'Listener', text: 'Blessed are the peacemakers... I keep thinking about that one.' }],
+      [{ speaker: 'Listener', text: 'Blessed are the peacemakers... I keep thinking about that one.', source: 'retold from Matthew 5:9' }],
       [{ speaker: 'Listener', text: 'My neighbor told me about him. I am glad I came.' }],
     ];
     this.dialogue.start({ lines: lines[Math.floor(Math.random() * lines.length)] });
@@ -772,7 +772,7 @@ export class MountainScene extends Phaser.Scene {
   private completeSermon() {
     this.dialogue.start({
       lines: [
-        { speaker: 'Jesus', text: 'You have seen the kingdom lived. Now go, and do likewise.', nameColor: '0xf0c840' },
+        { speaker: 'Narrator', text: 'You have met people who live these words.' },
       ],
       onComplete: () => {
         let save = loadSave();

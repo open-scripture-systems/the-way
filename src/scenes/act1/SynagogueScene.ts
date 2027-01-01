@@ -238,7 +238,7 @@ export class SynagogueScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Jesus',
-          text: '"The Spirit of the Lord is upon me, because he has anointed me to proclaim good news to the poor."',
+          text: '"The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor."', source: 'Luke 4:18 (BSB)',
           nameColor: '0xf0c840',
         },
       ],
@@ -252,7 +252,7 @@ export class SynagogueScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Afflicted Man',
-          text: 'What have you to do with us, Jesus of Nazareth? Have you come to destroy us? I know who you are, the Holy One of God!',
+          text: '"What do You want with us, Jesus of Nazareth? Have You come to destroy us? I know who You are—the Holy One of God!"', source: 'Mark 1:24 (BSB)',
         },
       ],
       onComplete: () => this.triggerExorcismEncounter(),
@@ -283,7 +283,7 @@ export class SynagogueScene extends Phaser.Scene {
       // PASS path: crowd dialogue only
       this.dialogue.start({
         lines: [
-          { speaker: 'Crowd', text: 'What is this? A new teaching, with authority!' },
+          { speaker: 'Crowd', text: '"What is this? A new teaching with authority!"', source: 'Mark 1:27 (BSB)' },
         ],
         onComplete: () => this.finishSequence(),
       });
@@ -294,7 +294,7 @@ export class SynagogueScene extends Phaser.Scene {
           lines: [
             {
               speaker: 'Jesus',
-              text: '"Be silent, and come out of him!"',
+              text: '"Be silent! Come out of him!"', source: 'Mark 1:25 (BSB)',
               nameColor: '0xf0c840',
             },
           ],
@@ -399,7 +399,7 @@ export class SynagogueScene extends Phaser.Scene {
     if (npc.npcName === 'Jesus') {
       this.dialogue.start({
         lines: [
-          { speaker: 'Jesus', text: 'Come, follow me.', nameColor: '0xf0c840' },
+          { speaker: 'Jesus', text: '"Come, follow Me."', source: 'Mark 1:17 (BSB)', nameColor: '0xf0c840' },
         ],
       });
     } else if (npc.npcName === 'Nicodemus') {
@@ -417,7 +417,7 @@ export class SynagogueScene extends Phaser.Scene {
     } else {
       this.dialogue.start({
         lines: [
-          { speaker: 'Villager', text: 'Have you ever heard teaching like this? Even the unclean spirits obey him.' },
+          { speaker: 'Villager', text: 'Have you ever heard teaching like this? Even the unclean spirits obey him.', source: 'retold from Mark 1:27' },
         ],
       });
     }

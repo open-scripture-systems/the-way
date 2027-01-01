@@ -107,7 +107,7 @@ export class PassionScene extends Phaser.Scene {
         lines: [
           {
             speaker: 'Jesus',
-            text: '"Father, forgive them, for they know not what they do."',
+            text: '"Father, forgive them, for they do not know what they are doing."', source: 'Luke 23:34 (BSB)',
             nameColor: '0xf0c840',
           },
         ],
@@ -126,7 +126,7 @@ export class PassionScene extends Phaser.Scene {
       lines: [
         {
           speaker: 'Jesus',
-          text: '"It is finished."',
+          text: '"It is finished."', source: 'John 19:30 (BSB)',
           nameColor: '0xf0c840',
         },
       ],
