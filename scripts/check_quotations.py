@@ -7,7 +7,7 @@ the words in single quotes that are not quotations of a verse ("other"). To add 
 version and add it there. Three dots stand for words left out. Only the kind of quotation mark may differ from the text.
 
 A line of a scene says itself where its words come from: source: 'John 3:3 (BSB)' has to be the words of the verse, with or
-without the "Jesus replied" between them; source: 'retold from John 21:17' marks words that are not. Every line of Jesus has one."""
+without the "Jesus replied" between them; source: 'retold from John 21:17' marks words that are not. Every line of Jesus has one, also where He is still called the Stranger."""
 import glob, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -40,6 +40,7 @@ def same_words(words, verse):
     return True
 
 
+JESUS = ('Jesus', 'Stranger')   # He is not recognized at first at the tomb and on the road to Emmaus
 LINE = re.compile(r"""speaker:\s*'(?P<who>[^']*)',\s*text:\s*(?P<text>'(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*"|`[^`]*`),?(?P<rest>[^}]*)\}""")
 CARD = re.compile(r"""showScriptureCard\((?P<text>'(?:[^'\\]|\\.)*'), '(?P<source>[^']*)'\)""")
 SOURCE = re.compile(r"(\w[\w ]*?) (\d+):(\d+)(?:-(\d+))? \((\w+)\)$")
@@ -55,7 +56,7 @@ def speech(verse):
 
 def scene_problems(where, source, words, who, data):
     if not source:
-        return ['%s: words of Jesus without a source: %s' % (where, words)] if who == 'Jesus' else []
+        return ['%s: words of Jesus without a source: %s' % (where, words)] if who in JESUS else []
     if re.match(r'retold from \w[\w ]* \d+:[\d-]+$', source):
         return []
     m = SOURCE.match(source)
@@ -83,6 +84,8 @@ def scenes(data):
         found = [(m, who, s and s[1]) for m, who, s in found] + [(m, '', m['source']) for m in CARD.finditer(text)]
         if text.count('source: ') != sum(1 for _, who, s in found if who and s):
             out.append('%s: a line with a source that this check cannot read' % name)
+        if len(re.findall(r'''speaker: *['"](?:%s)['"]''' % '|'.join(JESUS), text)) != sum(1 for _, who, _ in found if who in JESUS):
+            out.append('%s: a line of Jesus that this check cannot read' % name)
         for m, who, source in found:
             words = re.sub(r'\\(.)', r'\1', m['text'][1:-1])
             count += bool(source and not source.startswith('retold'))
