@@ -92,7 +92,7 @@ export class TitleScene extends Phaser.Scene {
       resolution: 3,
     }).setOrigin(0.5);
 
-    this.add.text(width / 2, 73, ', John 14:6', {
+    this.add.text(width / 2, 73, 'John 14:6 (WEB)', {
       fontFamily: 'Georgia, "Times New Roman", serif',
       fontStyle: 'italic',
       fontSize: '11px',

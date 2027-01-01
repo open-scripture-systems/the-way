@@ -1,6 +1,6 @@
 # The Way
 
-> *"I am the way and the truth and the life."* (John 14:6)
+> *"I am the way and the truth and the life."* (John 14:6, Berean Standard Bible)
 
 A deeply biblical, open-source pixel art RPG that helps you walk alongside Jesus Christ. Inspired by EarthBound/Mother, Undertale, The Chosen, and Bible Project.
 
@@ -93,6 +93,9 @@ The most holy moments in the game have **no music**. The game trains you to asso
 - Sprites and tiles: Kenney's Tiny Town and Roguelike Characters packs (CC0, kenney.nl), loaded in BootScene; the Tiny Dungeon pack (CC0) is bundled for future scenes. Everything else is drawn with Phaser graphics primitives.
 - Audio: synthesised at runtime with the Web Audio API (see AudioSystem.ts); no audio files ship with the game.
 - Fonts: Press Start 2P (OFL), Crimson Text (OFL)
+
+### Scripture
+Verses quoted in the Scroll Rooms are from the [Berean Standard Bible](https://berean.bible) (BSB, public domain). The title screen quotes the [World English Bible](https://worldenglish.bible) (WEB, public domain). `python3 scripts/check_quotations.py` compares each one with the text of its verse; `npm run build` runs it first.
 
 ---
 

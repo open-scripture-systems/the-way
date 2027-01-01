@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "check": "python3 scripts/check_quotations.py",
+    "build": "npm run check && tsc && vite build",
     "preview": "vite preview"
   },
   "devDependencies": {
